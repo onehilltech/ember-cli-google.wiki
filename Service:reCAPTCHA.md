@@ -4,7 +4,7 @@
 
 Get your site key from the reCAPTCHA developer portal.
 
-    https://www.google.com/recaptcha
+* https://www.google.com/recaptcha
 
 Update the EmberJS environment configuration file in `config/environment`
 with properties for configuring reCAPTCHA for your application.
