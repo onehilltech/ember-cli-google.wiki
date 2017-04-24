@@ -47,6 +47,15 @@ again.
 > has a `submit` button, then the button will be automatically disabled until
 > a response is generated.
 
+### Handling expired reCAPTCHA
+
+There is a change that is the user waits to long to verify the response, then
+the reCAPTCHA will expire. To handle this event, add a callback to the component.
+
+```
+{{g-recaptcha-v2 onResponse=(mut response) onExpired=(action "expired")}}
+```
+
 ## More Information
 
 See the official [reCAPTHCA](https://www.google.com/recaptcha/intro/) documentation
