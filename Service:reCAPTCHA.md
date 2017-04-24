@@ -35,7 +35,7 @@ attribute is set by the parent component (or controller) when the invisible
 reCAPTCHA must be reset. For example, the user clicks outside the test window,
 which causes it to disappear, and then types on the corresponding HTML form. 
 In this scenario, the reCAPTCHA widget will not generate a response to verify
-the user is not a robot. Instead, they must reset the component, and try
+the user is not a robot. Instead, the user must reset the component, and try
 again.
 
 > If you place the invisible reCAPTCHA inside an HTML form, and the HTML form
