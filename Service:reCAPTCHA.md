@@ -19,8 +19,8 @@ Last, add the reCAPTCHA component to the template for the target route.
 ```
 
 In the example above, the reCAPTCHA response string will be stored in a
-variable named `response`. The response string can then be sent to the server
-with the rest of the request to verify the person is not a robot.
+variable named `response`. The response string can then be sent to the 
+server with the rest of form data to verify the person is not a robot.
 
 ### Using invisible reCAPTCHA
 
