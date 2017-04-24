@@ -58,5 +58,5 @@ The current add-on supports multiple reCAPTCHA widgets on the same route.
 
 ## More Information
 
-See the official [reCAPTHCA](https://www.google.com/recaptcha/intro/) documentation
+See the official [reCAPTHCA](https://developers.google.com/recaptcha/intro) documentation
 for more information.
