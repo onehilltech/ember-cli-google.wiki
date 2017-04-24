@@ -1,6 +1,6 @@
 # reCAPTCHA
 
-## Usage
+## Quick Start
 
 Get your site key from the reCAPTCHA developer portal.
 
