@@ -12,7 +12,7 @@ ENV.GoogleENV = {
 }
 ```
 
-Add the reCAPTCHA component to the template for the target route.
+Last, add the reCAPTCHA component to the template for the target route.
 
 ```
 {{g-recaptcha-v2 onResponse=(mut response)}}
