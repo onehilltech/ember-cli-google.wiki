@@ -2,7 +2,7 @@
 
 ## Usage
 
-First, get your site key from the reCAPTCHA developer portal.
+Get your site key from the reCAPTCHA developer portal.
 
     https://www.google.com/recaptcha
 
