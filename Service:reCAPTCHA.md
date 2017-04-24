@@ -45,12 +45,16 @@ again.
 ### Handling expired reCAPTCHA
 
 There is a change that is the user waits to long to verify the response, then
-the reCAPTCHA will expire. To handle this event, set an action to the `onExpired`
+the reCAPTCHA will expire. To handle this event, assing an action to the `onExpired`
 property.
 
 ```
 {{g-recaptcha-v2 onResponse=(mut response) onExpired=(action "expired")}}
 ```
+
+### Multiple reCAPTCHA widgets
+
+The current add-on supports multiple reCAPTCHA widgets on the same route.
 
 ## More Information
 
