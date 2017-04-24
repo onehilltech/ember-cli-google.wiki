@@ -37,9 +37,11 @@ Invisible reCAPTCHA is added to your page in a similar manner as v2.
 
 For invisible reCAPTCHA, you must provide a reset variable. This variable 
 is set by the parent component (or controller) when the invisible reCAPTCHA
-needs to be reset. For example, the user clicking outside the test screen,
-which causes it to disappear, and then typing on the corresponding form. In
-this scenario, the reCAPTCHA widget will not generate a response to verify
+needs to be reset. 
+
+For example, the user clicking outside the test screen,
+which causes it to disappear, and then types on the corresponding HTML form. 
+In this scenario, the reCAPTCHA widget will not generate a response to verify
 the user is not a robot. Instead, they must reset the component, and try
 again.
 
