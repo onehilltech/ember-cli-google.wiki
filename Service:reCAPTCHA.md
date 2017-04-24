@@ -31,7 +31,9 @@ with the rest of the request to verify the person is not a robot.
 
 Invisible reCAPTCHA is added to your page in a similar manner as v2. 
 
+```
 {{g-recaptcha-invisible onResponse=(mut response) reset=reset}}
+```
 
 For invisible reCAPTCHA, you must provide a reset variable. This variable 
 is set by the parent component (or controller) when the invisible reCAPTCHA
