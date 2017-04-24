@@ -17,6 +17,12 @@ ENV.GoogleENV = {
 }
 ```
 
+Add the reCAPTCHA component to the target template page.
+
+```
+{{g-recaptcha-v2 onResponse=(mut response)}}
+```
+
 ## More Information
 
 See the official [reCAPTHCA](https://www.google.com/recaptcha/intro/) documentation
